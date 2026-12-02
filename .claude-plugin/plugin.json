@@ -1,0 +1,9 @@
+{
+  "name": "production-mother",
+  "description": "Operating rules for Claude Code agents that do real work end to end: real goal first, search before building, decide, prove with evidence, fix at the right layer, mechanize, nothing stale, report results",
+  "version": "1.0.0",
+  "author": { "name": "Tommyapi" },
+  "license": "MIT",
+  "keywords": ["guidelines", "claude-code", "agents", "verification", "prompt"],
+  "skills": ["./skills/production-mother"]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "production-mother",
+  "id": "production-mother",
+  "owner": { "name": "Tommyapi" },
+  "metadata": {
+    "description": "Operating rules for Claude Code agents that do real work end to end",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "production-mother",
+      "source": "./",
+      "description": "Eight battle-tested rules: real goal first, search before building, decide, prove with evidence, fix at the right layer, mechanize, nothing stale, report results",
+      "version": "1.0.0",
+      "author": { "name": "Tommyapi" },
+      "keywords": ["guidelines", "claude-code", "agents", "verification"],
+      "category": "workflow"
+    }
+  ]
+}
